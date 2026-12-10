@@ -1,0 +1,26 @@
+name: teamsync
+description: "TeamSync - pelaporan & tindak lanjut tim lintas departemen (MVP, smartphone)."
+publish_to: 'none'
+version: 1.1.0+2
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  sqflite: ^2.4.1     # database lokal SQLite (Android & iOS)
+  path: ^1.9.0        # menyusun path file database
+  crypto: ^3.0.6      # hash password (SHA-256)
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  sqflite_common_ffi: ^2.3.4   # SQLite di komputer untuk test database (in-memory)
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/data/

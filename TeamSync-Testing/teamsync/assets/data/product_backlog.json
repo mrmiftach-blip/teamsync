@@ -1,0 +1,471 @@
+{
+ "source": "Sheet: Product Backlog TeamSync",
+ "sprint_length_weeks": 2,
+ "estimate_unit": "hari",
+ "sprints": [
+  {
+   "no": 1,
+   "name": "Fondasi",
+   "goal": "Fondasi: login berbasis peran + database, dashboard, struktur organisasi",
+   "dates": "2 minggu"
+  },
+  {
+   "no": 2,
+   "name": "Pelaporan",
+   "goal": "Pelaporan: kirim laporan bertag wajib, daftar & filter, komentar asinkron",
+   "dates": "2 minggu"
+  },
+  {
+   "no": 3,
+   "name": "Rilis MVP",
+   "goal": "Rilis MVP: papan kendala, notifikasi, unit test",
+   "dates": "2 minggu"
+  },
+  {
+   "no": 4,
+   "name": "Backend & kelengkapan",
+   "goal": "Backend & kelengkapan: API, keamanan password, lampiran, tambah kendala",
+   "dates": "2 minggu"
+  },
+  {
+   "no": 5,
+   "name": "Sinkronisasi & analitik",
+   "goal": "Sinkronisasi, push notification, analitik & ekspor, akun",
+   "dates": "2 minggu"
+  }
+ ],
+ "stories": [
+  {
+   "id": "US001",
+   "story": "Sebagai pengguna (Staf/Manajer/Pimpinan), saya ingin masuk cukup dengan memilih peran, sehingga saya cepat mengakses workspace sesuai tanggung jawab saya.",
+   "items": [
+    {
+     "id": "US001-01",
+     "item": "Halaman login pilih peran 1 ketukan, akun contoh terisi otomatis",
+     "type": "Fitur",
+     "size": "Kecil",
+     "priority": "Tinggi",
+     "sprint": 1,
+     "estimate": 2,
+     "status": "Selesai"
+    },
+    {
+     "id": "US001-02",
+     "item": "Tabel users di database SQLite + validasi email/password",
+     "type": "Fitur",
+     "size": "Sedang",
+     "priority": "Tinggi",
+     "sprint": 1,
+     "estimate": 3,
+     "status": "Selesai"
+    },
+    {
+     "id": "US001-03",
+     "item": "Batasi data sesuai lingkup akses tiap peran",
+     "type": "Fitur",
+     "size": "Sedang",
+     "priority": "Tinggi",
+     "sprint": 1,
+     "estimate": 3,
+     "status": "Selesai"
+    }
+   ]
+  },
+  {
+   "id": "US002",
+   "story": "Sebagai pimpinan, saya ingin melihat ringkasan laporan, kendala, dan tindak lanjut lintas departemen, sehingga saya cepat tahu unit mana yang perlu perhatian.",
+   "items": [
+    {
+     "id": "US002-01",
+     "item": "Kartu statistik laporan masuk, kendala terbuka, tindak lanjut pending",
+     "type": "Fitur",
+     "size": "Sedang",
+     "priority": "Tinggi",
+     "sprint": 1,
+     "estimate": 3,
+     "status": "Selesai"
+    },
+    {
+     "id": "US002-02",
+     "item": "Banner \"Prioritas hari ini\" dari selisih target terbesar",
+     "type": "Fitur",
+     "size": "Kecil",
+     "priority": "Sedang",
+     "sprint": 1,
+     "estimate": 1,
+     "status": "Selesai"
+    },
+    {
+     "id": "US002-03",
+     "item": "Ringkasan per departemen dengan tautan ke daftar laporan terfilter",
+     "type": "Fitur",
+     "size": "Sedang",
+     "priority": "Tinggi",
+     "sprint": 1,
+     "estimate": 2,
+     "status": "Selesai"
+    }
+   ]
+  },
+  {
+   "id": "US003",
+   "story": "Sebagai pengguna, saya ingin menelusuri struktur organisasi bertingkat, sehingga Department ID yang saya pakai untuk tagging laporan pasti valid.",
+   "items": [
+    {
+     "id": "US003-01",
+     "item": "Tabel departments 4 tingkat (Organisasi, Departemen, Sub-Departemen, Tim)",
+     "type": "Fitur",
+     "size": "Sedang",
+     "priority": "Tinggi",
+     "sprint": 1,
+     "estimate": 2,
+     "status": "Selesai"
+    },
+    {
+     "id": "US003-02",
+     "item": "Tree buka/tutup dan detail unit terpilih",
+     "type": "Fitur",
+     "size": "Sedang",
+     "priority": "Sedang",
+     "sprint": 1,
+     "estimate": 3,
+     "status": "Selesai"
+    },
+    {
+     "id": "US003-03",
+     "item": "Tombol \"Gunakan unit ini\" meneruskan Department ID ke form laporan",
+     "type": "Fitur",
+     "size": "Kecil",
+     "priority": "Sedang",
+     "sprint": 1,
+     "estimate": 1,
+     "status": "Selesai"
+    }
+   ]
+  },
+  {
+   "id": "US004",
+   "story": "Sebagai staf, saya ingin mengirim laporan kinerja dengan Department ID, kategori, prioritas, dan penanggung jawab, sehingga setiap laporan punya konteks dan pemilik tindak lanjut.",
+   "items": [
+    {
+     "id": "US004-01",
+     "item": "Form laporan dengan 4 tag wajib, progres tag, dan banner validasi",
+     "type": "Fitur",
+     "size": "Besar",
+     "priority": "Tinggi",
+     "sprint": 2,
+     "estimate": 5,
+     "status": "Selesai"
+    },
+    {
+     "id": "US004-02",
+     "item": "Simpan laporan ke tabel reports",
+     "type": "Fitur",
+     "size": "Sedang",
+     "priority": "Tinggi",
+     "sprint": 2,
+     "estimate": 2,
+     "status": "Selesai"
+    },
+    {
+     "id": "US004-03",
+     "item": "Simpan draft dan lanjutkan dari daftar laporan",
+     "type": "Fitur",
+     "size": "Sedang",
+     "priority": "Sedang",
+     "sprint": 2,
+     "estimate": 2,
+     "status": "Selesai"
+    },
+    {
+     "id": "US004-04",
+     "item": "Lampiran foto, PDF, atau Excel",
+     "type": "Fitur",
+     "size": "Sedang",
+     "priority": "Sedang",
+     "sprint": 4,
+     "estimate": 4,
+     "status": "Belum"
+    }
+   ]
+  },
+  {
+   "id": "US005",
+   "story": "Sebagai manajer, saya ingin mencari dan memfilter laporan, sehingga saya cepat menemukan laporan yang perlu ditinjau.",
+   "items": [
+    {
+     "id": "US005-01",
+     "item": "Pencarian judul laporan / Department ID",
+     "type": "Fitur",
+     "size": "Kecil",
+     "priority": "Tinggi",
+     "sprint": 2,
+     "estimate": 1,
+     "status": "Selesai"
+    },
+    {
+     "id": "US005-02",
+     "item": "Filter departemen, status, dan prioritas",
+     "type": "Fitur",
+     "size": "Sedang",
+     "priority": "Tinggi",
+     "sprint": 2,
+     "estimate": 2,
+     "status": "Selesai"
+    },
+    {
+     "id": "US005-03",
+     "item": "Filter tanggal dan paginasi",
+     "type": "Fitur",
+     "size": "Kecil",
+     "priority": "Rendah",
+     "sprint": 4,
+     "estimate": 2,
+     "status": "Belum"
+    }
+   ]
+  },
+  {
+   "id": "US006",
+   "story": "Sebagai anggota tim, saya ingin membaca dan membalas thread komentar laporan kapan saja, sehingga koordinasi berjalan tanpa harus rapat bersamaan.",
+   "items": [
+    {
+     "id": "US006-01",
+     "item": "Detail laporan dengan target, realisasi, dan selisih",
+     "type": "Fitur",
+     "size": "Sedang",
+     "priority": "Tinggi",
+     "sprint": 2,
+     "estimate": 2,
+     "status": "Selesai"
+    },
+    {
+     "id": "US006-02",
+     "item": "Thread komentar tersimpan di tabel comments",
+     "type": "Fitur",
+     "size": "Sedang",
+     "priority": "Tinggi",
+     "sprint": 2,
+     "estimate": 3,
+     "status": "Selesai"
+    },
+    {
+     "id": "US006-03",
+     "item": "Tandai selesai dan teruskan ke papan kendala",
+     "type": "Fitur",
+     "size": "Kecil",
+     "priority": "Sedang",
+     "sprint": 2,
+     "estimate": 1,
+     "status": "Selesai"
+    }
+   ]
+  },
+  {
+   "id": "US007",
+   "story": "Sebagai manajer, saya ingin memperbarui status kendala dari ponsel, sehingga progres terpantau tanpa rapat.",
+   "items": [
+    {
+     "id": "US007-01",
+     "item": "Papan kendala 4 tahap dalam bentuk tab",
+     "type": "Fitur",
+     "size": "Sedang",
+     "priority": "Tinggi",
+     "sprint": 3,
+     "estimate": 3,
+     "status": "Selesai"
+    },
+    {
+     "id": "US007-02",
+     "item": "Ubah status + riwayat di tabel kendala_history",
+     "type": "Fitur",
+     "size": "Kecil",
+     "priority": "Sedang",
+     "sprint": 3,
+     "estimate": 2,
+     "status": "Selesai"
+    },
+    {
+     "id": "US007-03",
+     "item": "Tambah kendala baru dari laporan",
+     "type": "Fitur",
+     "size": "Sedang",
+     "priority": "Sedang",
+     "sprint": 4,
+     "estimate": 3,
+     "status": "Belum"
+    }
+   ]
+  },
+  {
+   "id": "US008",
+   "story": "Sebagai penanggung jawab, saya ingin menerima notifikasi saat ada laporan, komentar, atau perubahan status, sehingga saya bisa menindaklanjuti saat sempat.",
+   "items": [
+    {
+     "id": "US008-01",
+     "item": "Daftar notifikasi belum dibaca/semua dan tandai dibaca",
+     "type": "Fitur",
+     "size": "Sedang",
+     "priority": "Tinggi",
+     "sprint": 3,
+     "estimate": 2,
+     "status": "Selesai"
+    },
+    {
+     "id": "US008-02",
+     "item": "Notifikasi otomatis saat laporan dikirim atau status berubah",
+     "type": "Fitur",
+     "size": "Sedang",
+     "priority": "Tinggi",
+     "sprint": 3,
+     "estimate": 2,
+     "status": "Selesai"
+    },
+    {
+     "id": "US008-03",
+     "item": "Push notification ke HP (Firebase Cloud Messaging)",
+     "type": "Fitur",
+     "size": "Besar",
+     "priority": "Sedang",
+     "sprint": 5,
+     "estimate": 8,
+     "status": "Belum"
+    }
+   ]
+  },
+  {
+   "id": "US009",
+   "story": "Sebagai tim pengembang, kami ingin pengujian otomatis, sehingga setiap rilis tetap stabil.",
+   "items": [
+    {
+     "id": "US009-01",
+     "item": "Unit test ViewModel (mandatory tagging)",
+     "type": "Perbaikan teknis",
+     "size": "Kecil",
+     "priority": "Sedang",
+     "sprint": 3,
+     "estimate": 1,
+     "status": "Selesai"
+    },
+    {
+     "id": "US009-02",
+     "item": "Integration test database (sqflite_common_ffi)",
+     "type": "Perbaikan teknis",
+     "size": "Sedang",
+     "priority": "Sedang",
+     "sprint": 4,
+     "estimate": 2,
+     "status": "Belum"
+    },
+    {
+     "id": "US009-03",
+     "item": "Product Backlog tersimpan di database & tampil di aplikasi",
+     "type": "Fitur",
+     "size": "Kecil",
+     "priority": "Sedang",
+     "sprint": 4,
+     "estimate": 2,
+     "status": "Selesai"
+    }
+   ]
+  },
+  {
+   "id": "US010",
+   "story": "Sebagai pimpinan, saya ingin data laporan tersinkron antar perangkat tim, sehingga semua orang melihat data yang sama.",
+   "items": [
+    {
+     "id": "US010-01",
+     "item": "Riset arsitektur backend dan API",
+     "type": "Riset",
+     "size": "Sedang",
+     "priority": "Tinggi",
+     "sprint": 4,
+     "estimate": 3,
+     "status": "Sedang dikerjakan"
+    },
+    {
+     "id": "US010-02",
+     "item": "Hash password di database",
+     "type": "Perbaikan teknis",
+     "size": "Kecil",
+     "priority": "Tinggi",
+     "sprint": 4,
+     "estimate": 1,
+     "status": "Selesai"
+    },
+    {
+     "id": "US010-03",
+     "item": "Backend REST API + autentikasi token",
+     "type": "Fitur",
+     "size": "Besar",
+     "priority": "Tinggi",
+     "sprint": 4,
+     "estimate": 10,
+     "status": "Belum"
+    },
+    {
+     "id": "US010-04",
+     "item": "Sinkronisasi SQLite dengan server (offline-first)",
+     "type": "Perbaikan teknis",
+     "size": "Besar",
+     "priority": "Tinggi",
+     "sprint": 5,
+     "estimate": 8,
+     "status": "Belum"
+    }
+   ]
+  },
+  {
+   "id": "US011",
+   "story": "Sebagai pengguna, saya ingin memulihkan password dan mengatur profil, sehingga akun saya aman dan sesuai kebutuhan.",
+   "items": [
+    {
+     "id": "US011-01",
+     "item": "Lupa password dan SSO perusahaan",
+     "type": "Fitur",
+     "size": "Sedang",
+     "priority": "Sedang",
+     "sprint": 5,
+     "estimate": 4,
+     "status": "Belum"
+    },
+    {
+     "id": "US011-02",
+     "item": "Profil, pengaturan, dan ubah password",
+     "type": "Fitur",
+     "size": "Sedang",
+     "priority": "Rendah",
+     "sprint": 5,
+     "estimate": 3,
+     "status": "Belum"
+    }
+   ]
+  },
+  {
+   "id": "US012",
+   "story": "Sebagai pimpinan, saya ingin melihat tren kinerja dan mengekspor laporan, sehingga mudah dipakai dalam rapat manajemen.",
+   "items": [
+    {
+     "id": "US012-01",
+     "item": "Grafik tren kinerja per departemen",
+     "type": "Fitur",
+     "size": "Besar",
+     "priority": "Sedang",
+     "sprint": 5,
+     "estimate": 5,
+     "status": "Belum"
+    },
+    {
+     "id": "US012-02",
+     "item": "Ekspor laporan ke PDF / Excel",
+     "type": "Fitur",
+     "size": "Sedang",
+     "priority": "Rendah",
+     "sprint": 5,
+     "estimate": 3,
+     "status": "Belum"
+    }
+   ]
+  }
+ ]
+}
